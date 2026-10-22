@@ -1,6 +1,3 @@
-#include <stdio.h>
-#include <string.h>
-
 char* reversePrefix(char* word, char ch) {
     int target_index = -1;
     
@@ -29,10 +26,4 @@ char* reversePrefix(char* word, char ch) {
     
     // Step 3: Return the modified or original string
     return word;
-}
-int main() {
-    char word1[] = "abcdefd";
-    char ch1 = 'd';
-    printf("%s\n", reversePrefix(word1, ch1));
-    return 0;
 }
