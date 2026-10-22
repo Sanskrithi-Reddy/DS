@@ -1,8 +1,10 @@
 #include<stdio.h>
 #include<ctype.h>
 #define MAX 20
+
 char stack[MAX],infix[MAX],postfix[MAX];
 int top=-1;
+
 push(char ele)
 {
     return stack[++top]=ele;
