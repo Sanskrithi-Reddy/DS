@@ -1,6 +1,7 @@
 #include<stdio.h>
 #include<stdlib.h>
 #define MAX 50
+
 int Queue[MAX];
 int front=-1, rear=-1;
 
