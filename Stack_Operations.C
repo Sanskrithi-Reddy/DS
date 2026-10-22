@@ -5,7 +5,6 @@
 void push(int el);
 void pop();
 void display();
-
 int top=-1;
 int stack[MAX];
 
