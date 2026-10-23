@@ -1,13 +1,13 @@
 #include<stdio.h>
 #include<stdlib.h>
-#define MAX 50
+#define MAX 5
 
 int Queue[MAX];
 int front=-1, rear=-1;
 
-void Insert()
+void Enqueue()
 {
-    int ele;
+    int el;
     if (rear==MAX-1)
         printf("Queue overflow");
     else
@@ -15,12 +15,12 @@ void Insert()
         if (front==-1)
         front=0;
         printf("Enter element to be scanned: ");
-        scanf("%d",&ele);
-        Queue[++rear]=ele;
+        scanf("%d",&el);
+        Queue[++rear]=el;
     }
 }
 
-void Delete()
+void Dequeue()
 {
     if (front==-1 || front>rear)
     {
@@ -56,15 +56,18 @@ int main()
         scanf("%d",&choice);
         switch(choice)
         {
-        case 1: Insert();
-                    break;
-            case 2: Delete();
-                    break;
-            case 3: Display();
-                    break;
+            case 1: 
+                Enqueue();
+                break;
+            case 2: 
+                Dequeue();
+                break;
+            case 3: 
+                Display();
+                break;
             case 4: exit(0);
             default:
-                printf("Invalid choice. PLeasse try again.\n");
+                printf("\nInvalid choice. PLease try again.\n");
         }
     }
 }
