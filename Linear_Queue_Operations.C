@@ -50,10 +50,11 @@ void Display()
 int main()
 {
     int choice;
-    while(1)
+    printf("\n1. Enqueue\n2. Dequeue\n3. Display\n4. Exit");
+    while (1)
     {
-        printf("\n1. Insert\n2. Delete\n3. Display\n4. Exit\nEnter your choice: ");
-        scanf("%d",&choice);
+        printf("\nEnter your choice: ");
+        scanf("%d", &choice);
         switch(choice)
         {
             case 1: 
