@@ -65,7 +65,7 @@ void display()
 
 int main()
 {
-    int choice, value;
+    int choice;
     printf("\n1. Enqueue\n2. Dequeue\n3. Display\n4. Exit\n");
     while (1)
     {
