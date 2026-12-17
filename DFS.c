@@ -1,8 +1,9 @@
 #include<stdio.h>
 void dfs(int);
-int n, i, a[10][10], vis[10], count;
+int n, a[10][10], vis[10], count;
 void main()
 {
+    int i, j;
     printf("enter the number of vertices\n");
     scanf("%d",&n);
     printf("enter the adjacency matrix\n");
@@ -15,6 +16,7 @@ void main()
         vis[i]=0;
     }
     printf("dfs traversal\n");
+    dfs(1);
     for(i=1;i<=n;i++)
     {
         if(vis[i]==0)
