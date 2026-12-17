@@ -1,6 +1,6 @@
 #include<stdio.h>
 void dfs(int);
-int n, i, j, a[10][10], vis[10], count;
+int n, i, a[10][10], vis[10], count;
 void main()
 {
     printf("enter the number of vertices\n");
@@ -20,7 +20,7 @@ void main()
         if(vis[i]==0)
         dfs(i);
     }
-    for (i = 0; i < n; i++)
+    for (i = 0; i <= n; i++)
     {
         if (vis[i])
         {
@@ -35,6 +35,7 @@ void main()
 }
 void dfs(int v)
 {
+    int j;
     vis[v]=1;
     printf("%d",v);
     for(j=1;j<=n;j++)
