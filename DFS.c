@@ -1,7 +1,7 @@
 #include<stdio.h>
 void dfs(int);
 int n, a[10][10], vis[10], count;
-void main()
+int main()
 {
     int i, j;
     printf("enter the number of vertices\n");
